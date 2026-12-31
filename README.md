@@ -11,6 +11,8 @@
 ![Windows](https://img.shields.io/badge/Windows-10%2F11_x64-0078D6?logo=windows&logoColor=white)
 ![Version](https://img.shields.io/badge/version-v3.0.0-informational)
 
+**[下载 CodexWingman.exe（Windows 10/11 x64，单文件免安装）](https://github.com/hexdexb/CodexWingman/releases/latest/download/CodexWingman.exe)** · [查看全部版本](https://github.com/hexdexb/CodexWingman/releases)
+
 ![CodexWingman 管理界面，使用演示数据](docs/main.png)
 
 [首次打开](docs/empty.png) · [添加子代理](docs/add.png) · [编辑子代理](docs/edit.png)
@@ -38,7 +40,7 @@
 ## 快速开始
 
 1. 准备 Windows 64 位系统和可用的 Codex 桌面版或 Codex CLI。准备支持 Responses API 及流式输出的模型服务。仅提供 `/chat/completions` 的接口无法直接使用。
-2. 将 `CodexWingman.exe` 放在固定目录，双击打开。若从源码开始，请先按下方步骤构建。
+2. 从 [Releases](https://github.com/hexdexb/CodexWingman/releases/latest) 下载 `CodexWingman.exe`，放在固定目录双击打开。若从源码开始，请先按下方步骤构建。
 3. 点击「添加子代理」，填写昵称、接口地址和 API Key。点击「获取模型」选择模型，也可手动输入模型名。
 4. 点击「测试并保存」。确认首次同步后，完全退出并重新打开 Codex，再新建对话。
 5. 点击卡片上的「复制指令」粘贴到 Codex，或直接点名调用。移动 EXE 后，从新位置打开并点击「重新同步」。
