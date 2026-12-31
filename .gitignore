@@ -1,0 +1,31 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Windows and local editors
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# PyInstaller and test output
+/build/
+/dist/
+/screens/
+*.exe
+*.log
+隔离 tests */
+
+# Local data and credentials
+.env
+.env.*
+.codex/
+.codexwingman/
+codexwingman-backups/
+agents.json
+auth.json
+key_*.txt
+workers/
